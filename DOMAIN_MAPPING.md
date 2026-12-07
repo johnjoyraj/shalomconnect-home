@@ -14,3 +14,4 @@
 | `school.shalomconnect.in` | Multi-School Management SaaS | `johnjoyraj/school` | GitHub Pages | Relative (`./`) | Live at `johnjoyraj.github.io/school/` |
 | `billbook.shalomconnect.in` | BillBook SaaS | `johnjoyraj/billbook` | GitHub Pages (needs Pages enabled) | Relative (`./`) | Repo ready; Pages disabled (`404`) |
 | `whatsapp.shalomconnect.in` | WhatsApp Customer Automation | `johnjoyraj/whatsapp-automation` | Render (`shalom-whatsapp-automation.onrender.com`) | `/` (Flask app) | Live on Render; custom domain Verified (TLS cert provisioning) |
+| `marriage.shalomconnect.in` | Shalom Marriage Connect | Local (`Marriage_Connect/shalom-marriage-connect`) | Firebase Hosting (`firebase.json` configured) | `/` | Build & tests verified; pending DNS & live Hosting deploy |
