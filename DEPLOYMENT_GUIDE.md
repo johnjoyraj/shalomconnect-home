@@ -51,3 +51,4 @@
 - `WHATSAPP-AUTOMATION` is a **Python Flask + Gunicorn** app (`Procfile`: `web: gunicorn app:app --workers 2 --threads 4 --timeout 120`).
 - **Cannot run on GitHub Pages.**
 - Deploy to Render, Railway, Fly.io, or a VPS with Python 3.11+, attach `whatsapp.shalomconnect.in` as a custom domain in that host's dashboard, and point the `whatsapp` DNS record in BigRock to that host's target.
+- **Production vs. Temporary Dev Servers:** When testing locally (`flask run` / `vite`), invoke `shalom-test-cleanup` afterward to stop temporary local dev servers without touching live GitHub Pages or hosted Gunicorn production processes.

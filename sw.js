@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shalom-connect-home-v1';
+const CACHE_NAME = 'shalom-connect-home-v2-maintenance';
 const ASSETS = [
   './',
   './index.html',
@@ -24,9 +24,10 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Network-first during maintenance so cached homepages immediately update
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    fetch(event.request).catch(() => caches.match(event.request))
   );
 });
